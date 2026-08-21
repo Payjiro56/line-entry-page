@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LINE登録はこちら</title>
+<meta name="description" content="プレゼントを受け取るには公式LINEへの登録が必要です。">
+<meta name="robots" content="noindex, nofollow">
+
+<!-- Xアプリ内ブラウザ等で共有された場合の簡易OGP（任意設定） -->
+<meta property="og:title" content="LINE登録はこちら">
+<meta property="og:description" content="プレゼントを受け取るには公式LINEへの登録が必要です。">
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="style.css">
+
+<!--
+  ▼Google Analytics(GA4)を使う場合はコメントアウトを外し、G-XXXXXXXXXX を
+  実際の測定IDに置き換えてください。設定しない場合はコメントのままでOKです。
+  GAが無くても script.js が localStorage にクリック数を記録します。
+-->
+<!--
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+-->
+</head>
+<body>
+
+<main class="card">
+  <h1 class="title">LINE登録はこちら</h1>
+  <p class="lead">プレゼントを受け取るには<br>公式LINEへの登録が必要です。</p>
+
+  <a id="lineBtn" class="cta-button" href="#" rel="noopener">
+    LINEアプリで開く
+  </a>
+
+  <button id="fallbackToggle" class="fallback-link" type="button">
+    LINEが開かない場合はこちら
+  </button>
+
+  <div id="fallbackBox" class="fallback-box" hidden>
+    <p>アプリが自動で開かない場合は、以下の方法をお試しください。</p>
+    <ol>
+      <li>LINEアプリのホーム画面右上の検索アイコンをタップ</li>
+      <li>下のLINE公式アカウントIDを検索窓に入力して追加</li>
+    </ol>
+    <div class="line-id-box">
+      <span id="lineIdText">@542widvk</span>
+      <button id="copyLineId" class="copy-button" type="button">コピー</button>
+    </div>
+    <a id="lineBtnFallback" class="cta-button cta-button--sub" href="#" rel="noopener" target="_blank">
+      ブラウザでLINEを開く
+    </a>
+  </div>
+
+  <noscript>
+    <p class="noscript-note">
+      JavaScriptが無効です。下記リンクからLINE公式アカウントを開いてください。<br>
+      <a href="https://line.me/R/ti/p/%40542widvk">https://line.me/R/ti/p/%40542widvk</a>
+    </p>
+  </noscript>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
